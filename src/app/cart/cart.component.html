@@ -1,1 +1,18 @@
 <p>cart works!</p>
+
+
+
+<div class="container">
+     <div class="card" style="width: 18rem;" *ngFor="let el of cartArr">
+        <img [src]="el.product.image" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">{{el.product.name}}</h5>
+          <p class="card-text">{{el.price}} GEL</p>
+                    <p class="card-text">{{el.quantity}} ცალი</p>
+          <button class="btn btn-success" (click)="up(el.product.id, el.product.price, el.quantity)">+</button>
+           <button class="btn btn-warning" (click)="down(el.product.id, el.product.price, el.quantity)">-</button> 
+          <button class="btn btn-danger" (click)="deleteProduct(el.product.id)">Delete</button>
+          <!-- <button (click)="add(el.price, el.id)" class="btn btn-primary">Add To Cart</button> -->
+        </div>
+    </div>
+</div>

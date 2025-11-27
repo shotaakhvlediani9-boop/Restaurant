@@ -1,13 +1,15 @@
 <nav>
   <div class="nav-container">
     <div class="logo">
-      <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" alt="logo">
-      <span>Foodie</span>
+      <img src="burger.png" alt="logo">
+      <span>Alma Dovar's Dishes</span>
     </div>
     <ul>
-      <li><a href="./index.html">Menu</a></li>
-      <li><a href="./cart.html">Cart</a></li>
-          <li><button class="logout btn btn-danger">Log In</button></li>
+      <li><a routerLink="/menu">Menu</a></li>
+      <li><a routerLink="/cart">Cart</a></li>
+      <li><a routerLink="/register">Register</a></li>
+           <li><a routerLink="/login">Log In</a></li>
+          <li><button class="logout btn btn-danger" (click)="logOUt()">Log Out</button></li>
     </ul>
   </div>
 </nav>
